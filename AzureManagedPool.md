@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"AzureManagedPool","message":"build date: 2025-02-04","labelColor":"#008000","color":"#3272d3","namedLogo":"github"}
+{"schemaVersion":1,"label":"AzureManagedPool","message":"build date: 2025-02-11","labelColor":"#008000","color":"#3272d3","namedLogo":"github"}
