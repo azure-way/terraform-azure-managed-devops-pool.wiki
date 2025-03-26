@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"AzureManagedPool-ScheduleAgent","message":"build date: 2025-03-19","labelColor":"#008000","color":"#3272d3","namedLogo":"github"}
+{"schemaVersion":1,"label":"AzureManagedPool-ScheduleAgent","message":"build date: 2025-03-26","labelColor":"#008000","color":"#3272d3","namedLogo":"github"}
